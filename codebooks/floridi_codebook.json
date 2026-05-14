@@ -1,0 +1,99 @@
+{
+  "framework": "Floridi and Cowls (2019) Five-Principle Framework",
+  "version": "1.0",
+  "description": "Trigger-phrase lexicon for paragraph-level coding of the five Floridi ethical principles in publisher GenAI policy texts. Each principle is operationalized as a policy-functional category whose linguistic indicators are observable in regulatory discourse.",
+  "coding_procedure": "Deterministic case-insensitive substring matching. A paragraph receives a binary indicator (0/1) per principle. Multi-label coding is permitted: a single paragraph may invoke multiple principles.",
+  "seed": 42,
+  "principles": {
+    "Beneficence": {
+      "policy_functional_category": "Permitted and supportive use",
+      "definition": "Policy frames AI as beneficial, productive, or value-adding to scholarly work.",
+      "trigger_phrases": [
+        "may use", "may employ", "may assist", "may support",
+        "useful for", "useful tool", "useful resource",
+        "support authors", "assist authors", "support the writing",
+        "improve efficiency", "improve productivity", "improve quality",
+        "enhance writing", "enhance the manuscript", "enhance clarity",
+        "beneficial", "advantage", "advantages of",
+        "valuable tool", "valuable resource", "added value",
+        "improve readability", "polish the language", "language editing",
+        "writing assistance", "grammar improvement"
+      ]
+    },
+    "Non_maleficence": {
+      "policy_functional_category": "Risk and integrity protection",
+      "definition": "Policy emphasizes harm prevention, integrity protection, or risk mitigation.",
+      "trigger_phrases": [
+        "risk of fabrication", "risk of hallucination", "risk of error",
+        "compromise integrity", "compromise the research", "scientific integrity",
+        "prevent misuse", "avoid misuse", "misuse of",
+        "ethical concerns", "ethical risk", "ethical issues",
+        "potential harm", "harmful", "harm to",
+        "fabricated content", "fabricated references", "fabricated citations",
+        "inaccurate", "misleading", "false information",
+        "data integrity", "research integrity", "publication integrity",
+        "plagiarism", "fabrication", "falsification",
+        "errors", "inaccuracies", "unreliable"
+      ]
+    },
+    "Autonomy": {
+      "policy_functional_category": "Control and responsibility",
+      "definition": "Policy preserves human agency and assigns responsibility for AI-assisted outputs.",
+      "trigger_phrases": [
+        "human oversight", "human review", "human verification",
+        "remain responsible", "remains responsible", "are responsible",
+        "final decision", "final responsibility", "final approval",
+        "authors retain", "authors must verify", "authors are accountable",
+        "human in the loop", "human judgment", "human supervision",
+        "ultimate responsibility", "bear responsibility", "take responsibility",
+        "manual review", "human check", "verify the output",
+        "human control", "under control of", "controlled by",
+        "remain accountable", "stay accountable", "accountability for"
+      ]
+    },
+    "Justice": {
+      "policy_functional_category": "Fairness and bias awareness",
+      "definition": "Policy addresses fairness, bias, equity, or non-discrimination.",
+      "trigger_phrases": [
+        "bias", "biased", "biases",
+        "fairness", "fair use", "fair representation",
+        "equitable", "equity", "equitable access",
+        "discrimination", "discriminatory", "non-discrimination",
+        "representational harm", "underrepresented", "marginalized",
+        "demographic bias", "gender bias", "racial bias",
+        "social bias", "cultural bias", "linguistic bias",
+        "inclusive", "inclusivity", "exclusion",
+        "minority groups", "underrepresented populations",
+        "training data bias", "algorithmic bias",
+        "disparate impact", "disparities"
+      ]
+    },
+    "Explicability": {
+      "policy_functional_category": "Transparency and disclosure",
+      "definition": "Policy mandates transparency, disclosure, or traceability of AI use.",
+      "trigger_phrases": [
+        "must disclose", "should disclose", "are required to disclose",
+        "acknowledge", "acknowledgment", "acknowledged in",
+        "transparent", "transparency", "transparently",
+        "report the use", "indicate the use", "state the use",
+        "in the methods", "in the acknowledgments", "in the cover letter",
+        "describe how", "explain how", "specify how",
+        "openly state", "explicitly state", "clearly state",
+        "transparent reporting", "disclosure requirement", "disclosure policy",
+        "declare the use", "declared", "declaration",
+        "reveal the use", "make explicit", "be explicit"
+      ]
+    }
+  },
+  "ambiguity_typology": {
+    "description": "Five-type ambiguity taxonomy applied as a secondary layer to all coded paragraphs.",
+    "types": {
+      "A1_Control_Permission_Tension": "Paragraph contains both prescriptive (must, cannot) and permissive (may, can) verbs.",
+      "A2_Ethics_Without_Enforcement": "Ethical statement appears without an associated prescriptive verb.",
+      "A3_Risk_Without_Enforcement": "Risk language appears without an associated governance rule.",
+      "A4_Transparency_Responsibility_Overlap": "Disclosure and accountability appear together without role clarity.",
+      "A5_Tokenistic_Fairness": "Single brief mention of fairness or bias without operational definition."
+    }
+  },
+  "citation": "Floridi, L., & Cowls, J. (2019). A unified framework of five principles for AI in society. Harvard Data Science Review, 1(1). https://doi.org/10.1162/99608f92.8cd550d1"
+}

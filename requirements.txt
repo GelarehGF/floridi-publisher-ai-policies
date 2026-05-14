@@ -1,0 +1,26 @@
+# Core data manipulation
+pandas==2.2.3
+numpy==1.26.4
+
+# Statistical testing
+scipy==1.14.1
+scikit-learn==1.5.2
+
+# Network analysis
+networkx==3.4.2
+
+# Visualization
+matplotlib==3.9.2
+
+# Document parsing
+python-docx==1.1.2
+
+# Sentiment analysis
+vaderSentiment==3.3.2
+
+# Excel export
+openpyxl==3.1.5
+
+# Jupyter notebook environment (optional, only needed if running outside Colab)
+jupyter==1.1.1
+ipykernel==6.29.5

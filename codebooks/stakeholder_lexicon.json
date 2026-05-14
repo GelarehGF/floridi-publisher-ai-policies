@@ -1,0 +1,57 @@
+{
+  "framework": "Stakeholder Coding for Role-Differentiated Governance Analysis",
+  "version": "1.0",
+  "description": "Ten-category stakeholder lexicon supporting the role-differentiated governance analysis (RQ2). Each category is detected via case-insensitive substring matching with word boundaries.",
+  "stakeholders": {
+    "Authors": [
+      "author", "authors", "co-author", "co-authors",
+      "corresponding author", "submitter", "submitters",
+      "researcher", "researchers"
+    ],
+    "Reviewers": [
+      "reviewer", "reviewers", "peer reviewer", "peer reviewers",
+      "referee", "referees", "peer review"
+    ],
+    "Editors": [
+      "editor", "editors", "editor-in-chief", "managing editor",
+      "associate editor", "editorial board", "editorial team",
+      "editorial staff"
+    ],
+    "Publishers": [
+      "publisher", "publishers", "press", "publishing house",
+      "publishing company"
+    ],
+    "Institutions": [
+      "institution", "institutions", "university", "universities",
+      "academic institution"
+    ],
+    "Readers": [
+      "reader", "readers", "audience", "public",
+      "scientific community"
+    ],
+    "AI_Systems": [
+      "ai system", "ai systems", "ai tool", "ai tools",
+      "generative ai", "large language model", "language model",
+      "chatgpt", "llm", "llms", "gpt"
+    ],
+    "Funders": [
+      "funder", "funders", "funding agency", "grant agency",
+      "funding body"
+    ],
+    "Vendors": [
+      "vendor", "vendors", "supplier", "suppliers",
+      "third party", "third-party", "service provider"
+    ],
+    "Subjects": [
+      "research subject", "human subject", "participants",
+      "patients", "study participants"
+    ]
+  },
+  "functional_groupings": {
+    "description": "Stakeholders grouped by functional role in the publishing workflow.",
+    "Production": ["Authors", "Reviewers", "Editors"],
+    "Institutional": ["Publishers", "Institutions", "Funders"],
+    "Receiving": ["Readers", "Subjects"],
+    "Technology": ["AI_Systems", "Vendors"]
+  }
+}

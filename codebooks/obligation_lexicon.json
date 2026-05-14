@@ -1,0 +1,77 @@
+{
+  "framework": "Obligation Verb and Action Type Coding",
+  "version": "1.0",
+  "description": "Two-layer obligation coding for analyzing how publisher policies distribute directive language across stakeholders.",
+  "obligation_verbs": {
+    "description": "Five categories of obligation verbs, used to compute the deontic strictness score.",
+    "Must": [
+      "must", "shall", "are required", "is required",
+      "have to", "has to"
+    ],
+    "Should": [
+      "should", "ought to", "are expected", "is expected"
+    ],
+    "May": [
+      "may", "can", "are allowed", "is allowed",
+      "are permitted", "is permitted"
+    ],
+    "Cannot": [
+      "cannot", "must not", "shall not",
+      "are not permitted", "is not permitted",
+      "are prohibited", "is prohibited",
+      "are not allowed", "is not allowed"
+    ],
+    "Responsible": [
+      "responsible", "accountable", "liable"
+    ]
+  },
+  "action_types": {
+    "description": "Eight categories of action types, used to characterize the obligation distribution per stakeholder.",
+    "Disclose": [
+      "disclose", "declare", "acknowledge",
+      "report the use", "indicate the use",
+      "state in the methods", "describe how"
+    ],
+    "Verify_or_Check": [
+      "verify", "verified by", "fact-check", "fact check",
+      "check the", "review the output", "ensure accuracy",
+      "manual review", "human review", "reviewed by"
+    ],
+    "Be_Responsible": [
+      "responsible", "accountable", "liable",
+      "remain responsible", "bear responsibility",
+      "take responsibility"
+    ],
+    "Cannot_Be_Author": [
+      "cannot be listed as", "cannot be an author",
+      "is not an author", "are not authors",
+      "not qualify for authorship",
+      "not satisfy authorship", "not meet authorship"
+    ],
+    "Prohibited_From": [
+      "must not", "cannot", "prohibited", "not permitted",
+      "not allowed", "banned", "strictly prohibited",
+      "shall not", "are forbidden"
+    ],
+    "Permitted_To": [
+      "may use", "can use", "permitted to", "allowed to",
+      "may employ", "are permitted", "is permitted",
+      "may make use", "encouraged to"
+    ],
+    "Protect_Confidentiality": [
+      "confidentiality", "confidential",
+      "not share", "do not upload",
+      "do not submit", "do not enter"
+    ],
+    "Use_AI_for_Task": [
+      "use ai to", "use ai for", "use chatgpt to",
+      "use generative", "employ ai", "rely on ai"
+    ]
+  },
+  "deontic_strictness_formula": "(Must + Cannot) / (May + Should)",
+  "strictness_interpretation": {
+    "above_1": "Strict obligations outnumber soft obligations (prescriptive register)",
+    "below_1": "Soft obligations outnumber strict obligations (permissive register)",
+    "around_1": "Balanced prescriptive and permissive language"
+  }
+}

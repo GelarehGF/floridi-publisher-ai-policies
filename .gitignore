@@ -1,0 +1,47 @@
+# Data directory (contains copyrighted publisher policy documents)
+data/
+*.docx
+*.doc
+*.pdf
+
+# Output artifacts
+results/
+output/
+*.xlsx
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS
+.Spotlight-V100
+.Trashes
+
+# Secrets and credentials (never commit these)
+*.key
+*.pem
+credentials.json
+.env.local
+service_account.json

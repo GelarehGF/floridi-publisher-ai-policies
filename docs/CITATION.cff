@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "Floridi Ethics Analysis of Publisher GenAI Policies"
+message: "If you use this code, please cite both the code and the associated manuscript."
+type: software
+authors:
+  - family-names: "[Author 1 surname]"
+    given-names: "[Author 1 given names]"
+    orcid: "[Author 1 ORCID]"
+  - family-names: "[Author 2 surname]"
+    given-names: "[Author 2 given names]"
+    orcid: "[Author 2 ORCID]"
+repository-code: "https://github.com/USERNAME/floridi-publisher-ai-policies"
+license: MIT
+keywords:
+  - "generative AI"
+  - "publisher policy"
+  - "Floridi ethics"
+  - "computational content analysis"
+  - "scholarly publishing"
+  - "AI governance"
+preferred-citation:
+  type: article
+  title: "Selective translation of AI ethics principles in academic publisher policies: Documenting the Justice gap and role-differentiated accountability"
+  authors:
+    - family-names: "[Author 1 surname]"
+      given-names: "[Author 1 given names]"
+    - family-names: "[Author 2 surname]"
+      given-names: "[Author 2 given names]"
+  year: 2026
+  journal: "[Journal name]"
+  doi: "[DOI placeholder]"
